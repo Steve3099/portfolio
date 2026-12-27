@@ -30,9 +30,9 @@ const EN = {
   "t27": "Accept, then confirm receipt",
   "t28": "Rate the other person",
   "t29": "C#, .NET Framework, Windows Forms, REST API",
-  "t30": "August 2025 to September 2026",
-  "t31": "August 2024 to July 2025",
-  "t32": "2022 to 2024",
+  "t30": "Aug 2025 to Sept 2026",
+  "t31": "Aug 2024 to July 2025",
+  "t32": "Sept 2022 to July 2024",
   "t33": "2019 to 2022",
   "t34": "Full-stack developer, Finclub",
   "t35": "Back office of an internal application in PHP (Zend Framework) and MySQL, front office in Node.js and Angular. I took features from requirements to delivery in a Scrum team, then trained the users.",
@@ -51,5 +51,7 @@ const EN = {
   "t48": "Write to me",
   "t49": "Copy address",
   "t50": "My GitHub profile",
+  "job": "Work",
+  "study": "Studies",
   "hint": "Drag my card or use its button."
 };

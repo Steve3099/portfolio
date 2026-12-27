@@ -62,9 +62,20 @@ ul,ol{padding-left:1.2em;margin:0 0 18px}li{margin-bottom:8px}
 .pair li::before{content:counter(n);flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:#ffc629;color:#2a1037;font-weight:700}
 
 .band{background:var(--band);padding-block:clamp(56px,8vw,96px)}
-.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:4px 32px;padding-block:22px}
-.job+.job{border-top:1px solid var(--rule)}
-.job .when{font-weight:600;margin:0;padding-top:3px}
+/* Frise : --s et --e sont des mois comptés depuis janvier 2019, sur 96 mois */
+.axis,.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:48px;--bar:var(--fill)}
+.axis{align-items:end;position:relative}
+.key{display:flex;gap:20px;margin:0 0 8px;font-size:15px}
+.key span::before{content:"";display:inline-block;width:22px;height:12px;border-radius:4px;background:var(--fill);margin-right:8px}
+.key .study::before{background:var(--blue)}
+.years{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));font-weight:600;padding-bottom:8px}
+.job{border-top:1px solid var(--rule)}
+.job>div:first-of-type{padding-block:24px}
+.job.study{--bar:var(--blue)}
+.track{background:linear-gradient(90deg,var(--rule) 1px,transparent 1px) 0 0/12.5% 100%;padding-block:24px}
+.bar{height:28px;border-radius:6px;background:var(--bar);margin-left:calc(var(--s)/96*100%);width:calc((var(--e) - var(--s))/96*100%)}
+.when{font-weight:600;margin:0 0 6px;padding-left:calc(var(--s)/96*100%);max-width:none}
+.when.end{padding:0 calc((96 - var(--e))/96*100%) 0 0;text-align:right}
 .job h3{margin-bottom:6px}.job p:last-child{margin:0}
 .job .where{color:var(--soft);margin-bottom:6px}
 dl{margin:0}
@@ -81,7 +92,10 @@ footer :focus-visible{outline-color:#fff}
 
 @media(max-width:860px){
   .intro,.lead,.pair{grid-template-columns:minmax(0,1fr)}
-  .job,dl div{grid-template-columns:minmax(0,1fr)}
+  .axis,.job,dl div{grid-template-columns:minmax(0,1fr)}
+  .job>div:first-of-type{padding-block:12px 28px}
+  .track{order:-1;padding-block:16px 20px}
+  .years{font-size:15px}
 }
 @media(max-width:640px){
   nav{column-gap:16px}nav .me{order:-2}#lang{order:-1}nav::after{content:"";width:100%;order:-1}
