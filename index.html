@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Steve Ramiandrisoa, développeur full-stack</title>
+<meta name="claude:search" content="Portfolio en français et en anglais d'un développeur full-stack : projets avec captures d'écran, expériences, compétences et contact. La page s'ouvre sur un petit tableau de recrutement jaune où l'on déplace la carte du développeur d'une colonne à l'autre.">
+<meta name="description" content="Steve Ramiandrisoa, développeur full-stack : projets, expériences, compétences et contact.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projets" data-t="t0">Aller aux projets</a>
+<header class="hero">
+  <nav class="wrap" aria-label="Sections">
+    <a class="me" href="#accueil">Steve Ramiandrisoa</a>
+    <a href="#projets" data-t="t1">Projets</a>
+    <a href="#parcours" data-t="t2">Parcours</a>
+    <a href="#competences" data-t="t3">Compétences</a>
+    <a href="#contact">Contact</a>
+    <button type="button" id="lang" lang="en">English</button>
+  </nav>
+  <div class="wrap intro" id="accueil">
+    <h1 data-t="t4">Développeur <span class="nb">full-stack</span>, de l’API à l’interface</h1>
+    <p data-t="t5">Je conçois, développe et livre des applications web et métier avec Angular, Vue.js, Node.js, .NET, Java et Python. Deux ans d’expérience en entreprise.</p>
+  </div>
+  <div class="wrap">
+    <div class="board" id="board">
+      <section data-col="0"><h2 data-t="t6">À rencontrer</h2><div class="slot"></div></section>
+      <section data-col="1"><h2 data-t="t7">Entretien</h2><div class="slot"></div></section>
+      <section data-col="2"><h2 data-t="t8">Dans l’équipe</h2><div class="slot"></div></section>
+    </div>
+    <p class="hint"><span data-t="hint">Glissez ma carte ou utilisez son bouton.</span> <span id="said" role="status"></span></p>
+  </div>
+</header>
+
+<main>
+<section class="wrap" id="projets">
+  <h2 data-t="t1">Projets</h2>
+  <article class="lead">
+    <div class="text">
+      <h3 data-t="t9">Suivi de candidatures</h3>
+      <p data-t="t10">Une application pour savoir où l’on a postulé, où l’on en est et qui relancer. C’est elle qui a inspiré le tableau en haut de cette page.</p>
+      <ul>
+        <li data-t="t11">Chaque personne ne voit que ses candidatures, et des tests sur une vraie base PostgreSQL le vérifient.</li>
+        <li data-t="t12">Les changements repérés dans des e-mails sont montrés avant d’être appliqués.</li>
+        <li data-t="t13">Tests et compilation sont lancés à chaque envoi avec GitHub Actions.</li>
+      </ul>
+      <p class="tech">Java 21, Spring Boot 4, Angular 22, PostgreSQL, Docker</p>
+      <p><a class="btn" href="https://github.com/Steve3099/suivi-candidatures" data-t="t14">Voir le code sur GitHub</a></p>
+      <p class="small" data-t="t15">Projet personnel de 2026, développé avec l’assistance de Claude Code.</p>
+    </div>
+    <div class="shots">
+      <div class="pick" id="pick" role="group" aria-label="Choisir une capture d’écran">
+        <button type="button" data-img="tableau" aria-pressed="true" data-t="t16">Tableau</button>
+        <button type="button" data-img="liste" aria-pressed="false" data-t="t17">Liste</button>
+        <button type="button" data-img="historique" aria-pressed="false" data-t="t18">Historique</button>
+        <button type="button" data-img="import" aria-pressed="false">Import</button>
+      </div>
+      <img id="shot" src="images/tableau.webp" width="1600" height="843" alt="Tableau de candidatures, avec une colonne par statut">
+      <p class="small" data-t="t19">Données fictives.</p>
+    </div>
+  </article>
+
+  <div class="pair">
+    <article>
+      <h3 data-t="t20">API d’analyse de cryptomonnaies</h3>
+      <p data-t="t21">Une API qui collecte les prix de centaines de cryptomonnaies, les met à jour à heures fixes et mesure leur risque : volatilité, valeur à risque (VaR), bêta, asymétrie.</p>
+      <svg id="chart" role="img" aria-label="Rendements quotidiens du bitcoin du 8 février au 7 mai 2025. La VaR à 1 % est de moins 6,9 %."></svg>
+      <p class="small" data-t="t22">Rendements quotidiens du bitcoin, de février à mai 2025, calculés avec les prix enregistrés par le projet.</p>
+      <p class="tech">Python, FastAPI, pandas, NumPy, MongoDB</p>
+    </article>
+    <article>
+      <h3 data-t="t23">Troque, l’échange d’objets</h3>
+      <p data-t="t24">Une application Windows pour échanger des objets sans argent, reliée à une API REST. J’ai développé ce client de bureau dans un projet d’équipe de master.</p>
+      <ol>
+        <li data-t="t25">Publier un objet avec ses photos</li>
+        <li data-t="t26">Proposer un échange</li>
+        <li data-t="t27">Accepter, puis confirmer la réception</li>
+        <li data-t="t28">Noter l’autre personne</li>
+      </ol>
+      <p class="tech" data-t="t29">C#, .NET Framework, Windows Forms, API REST</p>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="parcours">
+  <div class="wrap">
+    <h2 data-t="t2">Parcours</h2>
+    <article class="job">
+      <p class="when" data-t="t30">Août 2025 à septembre 2026</p>
+      <div><h3 data-t="t34">Développeur full-stack, Finclub</h3>
+      <p class="where">Ébène, Rose Hill</p>
+      <p data-t="t35">Back office d’une application interne en PHP (Zend Framework) et MySQL, front office en Node.js et Angular. J’ai suivi les fonctionnalités de l’analyse du besoin à la livraison, en équipe Scrum, puis formé les utilisateurs.</p></div>
+    </article>
+    <article class="job">
+      <p class="when" data-t="t31">Août 2024 à juillet 2025</p>
+      <div><h3 data-t="t36">Développeur logiciel et référent technique, Club 101</h3>
+      <p data-t="t37">Un logiciel métier en C# et .NET créé de zéro, de la collecte des besoins à la mise en production, avec une interface de score en temps réel et un tableau de classement synchronisé.</p></div>
+    </article>
+    <article class="job">
+      <p class="when" data-t="t32">2022 à 2024</p>
+      <div><h3 data-t="t38">Master 2 MIAGE MBDS, Université Côte d’Azur</h3>
+      <p data-t="t39">Développement logiciel, big data et business intelligence.</p></div>
+    </article>
+    <article class="job">
+      <p class="when" data-t="t33">2019 à 2022</p>
+      <div><h3 data-t="t40">Licence en informatique, ITUniversity</h3>
+      <p data-t="t41">Développement d’application.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="wrap" id="competences">
+  <h2 data-t="t3">Compétences</h2>
+  <dl>
+    <div><dt data-t="t42">Interface</dt><dd>Angular, Vue.js 3, React, TypeScript, JavaScript</dd></div>
+    <div><dt data-t="t43">Serveur</dt><dd>Node.js, .NET Core, Java, FastAPI (Python), PHP</dd></div>
+    <div><dt data-t="t44">Données</dt><dd>PostgreSQL, MySQL, SQL Server, MongoDB, Firebase, Hadoop</dd></div>
+    <div><dt>Architecture</dt><dd data-t="t46">API REST, microservices</dd></div>
+    <div><dt data-t="t45">Livraison</dt><dd data-t="t47">Docker, Git, intégration et déploiement continus</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2 data-t="t48">Écrivez-moi</h2>
+    <p class="mail"><a href="mailto:ramiandrisoasteve@gmail.com" id="mail">ramiandrisoasteve@gmail.com</a></p>
+    <p class="acts"><button class="btn" type="button" id="copy" data-t="t49">Copier l’adresse</button> <a class="btn line" href="https://github.com/Steve3099" data-t="t50">Mon profil GitHub</a></p>
+  </div>
+</footer>
+<script src="en.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
